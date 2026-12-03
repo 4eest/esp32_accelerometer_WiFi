@@ -13,7 +13,15 @@ void readSensor() {
   data.gx = data.gx + 0.1;
   data.gy = data.gy + 0.1;
   data.gz = data.gz + 0.1;
+  computeMagnitude(); // Update the magnitudes after reading new sensor data
 };
+
+void computeMagnitude() {
+    // Implement magnitude computation logic here
+    // This function can calculate the magnitude of acceleration and gyroscope data
+    accMagnitude = sqrt(data.ax * data.ax + data.ay * data.ay + data.az * data.az);
+    gyroMagnitude = sqrt(data.gx * data.gx + data.gy * data.gy + data.gz * data.gz);
+}
 
 void calibrateSensor() {
     // Implement calibration logic here

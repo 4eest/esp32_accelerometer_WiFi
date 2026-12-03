@@ -35,6 +35,8 @@ struct uController {
 extern struct sensorData data; // Current sensor readings
 extern struct sensorData sensorBuffer[10]; // Buffer to hold the last 10 sensor readings
 extern int bufferIndex; // Index to keep track of the current position in the buffer
+extern float accMagnitude; // Magnitude of acceleration
+extern float gyroMagnitude; // Magnitude of gyroscope data
 
 extern struct uController uC; // Global uController instance
 extern struct usrCommands uCmd; // Global usrCommands instance

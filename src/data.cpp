@@ -18,6 +18,9 @@ struct sensorData data = {0.0, 0.0, 0.0, 0.0, 0.0, 0.0}; // Initialize sensorDat
 struct sensorData sensorBuffer[10] = {{0.0, 0.0, 0.0, 0.0, 0.0, 0.0}}; // Buffer to hold the last 10 sensor readings
 int bufferIndex = 0; // Index to keep track of the current position in the buffer
 
+float accMagnitude = 0.0; // Magnitude of acceleration
+float gyroMagnitude = 0.0; // Magnitude of gyroscope data
+
 struct uController uC = {false, false, false}; // Initialize uController with default values
 
 struct usrCommands uCmd; // globals are zero-initialized, so all flags start false
